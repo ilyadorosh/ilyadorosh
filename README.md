@@ -4,4 +4,4 @@
 - 
 - coevolving with AI, biotech, stock market.
 - 💞️ I’m looking for a job 
-- 📫 You can find me on LinkedIn, Twitter
+- 📫 You can find me on LinkedIn, X(Twitter)
